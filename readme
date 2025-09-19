@@ -1,0 +1,14 @@
+# Crocodile Dataset Analysis
+
+This project applies **Linear Regression** and **Logistic Regression** on a crocodile dataset to analyze patterns between crocodile length, weight, and age classification (Adult vs Juvenile).
+
+## Files
+- `main.py` → Python script that runs regression models and plots graphs.
+- `crocodile_dataset.csv` → Input dataset.
+- `requirements.txt` → List of required Python packages.
+
+## Setup Instructions
+1. Clone this repository or download the files.
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
